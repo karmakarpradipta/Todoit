@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="App.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo"><span class="material-symbols-rounded">
+task_alt
+</span><h2>Todoit</h2></div>
+      <div class="header-actions">
+        <button class="btn toggle-theme" id="theme-toggle-btn">
+          <span class="material-symbols-rounded"> dark_mode </span>
+        </button>
+        <div class="menu-container">
+          <button class="btn header-menu-btn" id="header-menu-btn">
+            <span class="material-symbols-rounded"> more_vert </span>
+          </button>
+          <div class="header-option-menu" id="header-option-menu">
+            <ul>
+              <li>
+                <span class="material-symbols-rounded"> move_item </span>Import
+              </li>
+              <li>
+                <span class="material-symbols-rounded"> file_export </span
+                >Export
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <div class="task-add-section"></div>
+      <div class="task-list-section"></div>
+    </main>
+    <footer class="footer"></footer>
+  </body>
+</html>
